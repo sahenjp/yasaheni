@@ -7,9 +7,9 @@ report it, and what the project does and does not protect.
 
 Please do not open a public issue for a security problem.
 
-* Use GitHub's **private vulnerability reporting**: the *Security* tab of [this repository](https://github.com/yasakani-dev/yasakani/security), then
+* Use GitHub's **private vulnerability reporting**: the *Security* tab of [this repository](https://github.com/sahenjp/yasaheni/security), then
   *Report a vulnerability*.
-* Or e-mail <yasakani0823@gmail.com> with "Security" in the subject.
+* Or e-mail <hello@sahen.site> with "Security" in the subject.
 * This is a one-person project. Expect an acknowledgement within about 7 days, and an honest answer about what can and cannot be fixed.
   If you want credit in the release notes, say so.
 
